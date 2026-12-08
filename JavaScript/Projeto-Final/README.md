@@ -1,5 +1,5 @@
 Projeto Final – Portfólio
-Aluno: Luiz Fernando Cardoso Timo
+Aluno: Arthur Parente Cabral
 
 Disciplina: Desenvolvimento de Interface – CEUB
 
