@@ -1,0 +1,214 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #e3eaf4;
+  color: #1c1c1c;
+  line-height: 1.6;
+}
+
+.conteudo {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.faixa {
+  padding: 50px 0;
+}
+
+.topo {
+  padding: 70px 0;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 38px;
+  color: #14213d;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: #14213d;
+}
+
+.subtitulo {
+  font-size: 18px;
+  color: #1d3557;
+  font-weight: bold;
+}
+
+.topo p {
+  max-width: 700px;
+}
+
+.duas-colunas {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.duas-colunas > * {
+  flex: 1;
+}
+
+.dados {
+  list-style: none;
+  padding: 20px;
+  margin: 0;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.dados li {
+  padding: 6px 0;
+}
+
+.dados a {
+  color: #14213d;
+  font-weight: bold;
+}
+
+.grupos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grupo {
+  flex: 1 1 250px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.grupo h3 {
+  margin-top: 0;
+  color: #14213d;
+}
+
+.grupo ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.grupo li {
+  padding: 3px 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 400px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #14213d;
+}
+
+.tags {
+  font-size: 14px;
+  color: #444444;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.contatos {
+  list-style: none;
+  padding: 0;
+}
+
+.contatos li {
+  padding: 4px 0;
+}
+
+.contatos a {
+  color: #14213d;
+  font-weight: bold;
+}
+
+footer {
+  color: #14213d;
+  text-align: center;
+  padding: 18px 10px;
+  border-top: 1px solid #c5d3e8;
+}
+
+footer p {
+  margin: 0;
+}
+
+a:focus {
+  outline: 3px solid #14213d;
+  outline-offset: 2px;
+}
+
+section {
+  scroll-margin-top: 55px;
+}
+
+.menu {
+  background-color: #14213d;
+  position: sticky;
+  top: 0;
+}
+
+.menu nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 14px 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #c5d3e8;
+}
+
+.menu a:focus {
+  outline-color: white;
+}
+
+#botao-topo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  background-color: #14213d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  display: none;
+}
+@media (max-width: 700px) {
+  .duas-colunas {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .card {
+    flex-basis: 100%;
+  }
+}
